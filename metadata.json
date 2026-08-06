@@ -1,0 +1,6 @@
+{
+  "name": "worconsince",
+  "description": "Plataforma inteligente de mentoria pedagógica e formatação acadêmica automatizada (ABNT, CAMES, UNIKIN, UMNG, UOB, UEM) para estudantes e pesquisadores.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
